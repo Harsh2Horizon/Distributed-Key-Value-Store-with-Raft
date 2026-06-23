@@ -1,0 +1,10 @@
+# Build output
+/bin/
+
+# Local cluster runtime state (data dirs, logs)
+/run/
+/data/
+
+# Go test/coverage artifacts
+*.out
+*.test
